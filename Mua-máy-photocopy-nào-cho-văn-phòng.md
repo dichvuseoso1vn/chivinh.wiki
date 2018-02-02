@@ -17,6 +17,8 @@ Anh Chị nên chú ý đến công suất bản photocopy, công suất lớn t
 
 bên cạnh đó, tuổi thọ máy càng cao thì chi phí cũng càng tăng. Hãy cân nhắc tài chính kĩ càng trước lúc quyết định “rinh” một dòng máy.
 
+>>>> Xem ngay [https://www.youtube.com/watch?v=euRGp868eHM](Video hướng dẫn dịch vụ thuê máy photocopy ở tphcm)
+
 ### **3. Lưu ý không gian văn phòng khi mua photocopy**
 
 Đây là một rong các quan tâm quan yếu, do Bạn không thể mang 1 dòng máy in to về đặt tại phòng mang dung tích bé sẽ cực kỳ mất thẩm mỹ và tốn thể tích lao động của Anh Chị. Bây giờ, có những loại máy in mini để bàn để tạo ra cho những văn phòng bé hẹp hay cho các cá nhân muốn sử dụng máy photocopy màu tại nhà.
