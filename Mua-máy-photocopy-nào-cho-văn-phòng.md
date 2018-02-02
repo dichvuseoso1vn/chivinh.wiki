@@ -17,7 +17,7 @@ Anh Chị nên chú ý đến công suất bản photocopy, công suất lớn t
 
 bên cạnh đó, tuổi thọ máy càng cao thì chi phí cũng càng tăng. Hãy cân nhắc tài chính kĩ càng trước lúc quyết định “rinh” một dòng máy.
 
->>>> Xem ngay [https://www.youtube.com/watch?v=euRGp868eHM](Video hướng dẫn dịch vụ thuê máy photocopy ở tphcm)
+>>>> Xem ngay [Video hướng dẫn dịch vụ thuê máy photocopy ở tphcm](https://www.youtube.com/watch?v=euRGp868eHM)
 
 ### **3. Lưu ý không gian văn phòng khi mua photocopy**
 
